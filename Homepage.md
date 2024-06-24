@@ -62,8 +62,8 @@ $ pulp -r plugin-name
 
 ## This is it? 😞 
 Of course not. 
-- Read [the Pit section](https://github.com/luigi-ms/bacuri-framework/wiki/Pit) if you want to know which tags are currently stylized.
-- See [the Pulp section](https://github.com/luigi-ms/bacuri-framework/wiki/Pulp) for a better understading of the plugin system
-- And if you are interested in create your own plugin, [the Plugin Creation section](https://github.com/luigi-ms/bacuri-framework/wiki/Plugin-creation) have a tutorial for you.
+- Read the [[Pit section|Pit]] if you want to know which tags are currently stylized.
+- See the [[Pulp section|Pulp]] for a better understading of the plugin system
+- And if you are interested in create your own plugin, the [[Plugin Creation section|plugincreation]] have a tutorial for you.
 
 Thanks for reading!
