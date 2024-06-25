@@ -155,5 +155,5 @@ Switch button
 
 ## See also
 - [[Pulp|Pulp]]
-- Sass documentation
-- Semantic HTML
+- [Sass documentation](https://sass-lang.com/documentation/)
+- [Semantic HTML](https://developer.mozilla.org/en-US/curriculum/core/semantic-html/)
