@@ -33,3 +33,8 @@ To remove from the system:
 ```bash
 $ pulp -r plugin-name
 ```
+
+## See also
+
+- [[Plugin Creation|plugincreation]]
+- [[Pit|Pit]]

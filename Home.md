@@ -33,17 +33,6 @@ Following Semantic HTML concepts, the basic layout is nav + main + footer(as sho
   </footer>
 </body>
 ```
-
-Since these tags are flexbox containers, the section and span tags can be used as a grid container
-
-```html
-<section class="grid-container">
-   <span class="cols-1"></span>
-   <span class="cols-2"></span>
-   <span class="cols-3"></span>
-</section>
-``` 
-
 ### Expanding it
 After the download finishes, you will need to create the files for plugin management. The system is already installed in your machine, so just run the following:
 ```bash
