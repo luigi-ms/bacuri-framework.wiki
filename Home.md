@@ -17,22 +17,14 @@ $ npm install bacuri
 ```bash
 $ yarn add bacuri
 ```
-### Styling with
-Following Semantic HTML concepts, the basic layout is nav + main + footer(as shown bellow)
 
-```html
-<body>
-  <nav class="nav-bar">
-    <!-- the navbar -->
-  </nav>
-  <main class="main-content">
-    <!-- the main container -->
-  </main>
-  <footer class="footer-section">
-    <!-- footer content -->
-  </footer>
-</body>
+### Styling with
+Import the basic stylish by adding the following line to your main Sass file:
+
+```css
+@import "node_modules/bacuri/dist/pit.scss";
 ```
+
 ### Expanding it
 After the download finishes, you will need to create the files for plugin management. The system is already installed in your machine, so just run the following:
 ```bash
@@ -43,12 +35,6 @@ And for install any plugin, just run this command:
 ```bash
 $ pulp -a author/plugin-name
 ```
-
-To remove it, just type the plugin name:
-```bash
-$ pulp -r plugin-name
-```
-
 ## This is it? 😞 
 Of course not. 
 - Read the [[Pit section|Pit]] if you want to know which tags are currently stylized.

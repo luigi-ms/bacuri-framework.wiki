@@ -15,11 +15,27 @@ The recommended file structure:
 ./README.md
 ./info.json
 ./main.scss
-./main.js
 ./compoments/
-./scripts/
 
 ```
+
+### Info.JSON
+
+This contain all the info the system should know about your plugin. 
+Its fields are:
+
+- name: The snake-cased name of your plugin
+- description: A short explanation of what it does
+- author: Your username in Github
+- version: The hash of the last commit
+
+### Main
+
+This is the file that connects the plugin to Pulp. It should import all your compoments
+
+### Components
+
+That is where all .scss files/compoments are stored
 
 ## See also
 
