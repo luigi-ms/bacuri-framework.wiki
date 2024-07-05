@@ -3,7 +3,7 @@
 ## What is this? 🤔 
 Bacuri is a framework focused on Semantic HTML customizable with a plugin system. It is divided by two complementary parts:
 
-1. **The Pit**: is an amount of Sass classes that customizes basic things and sets a color scheme. Some classes are meant to be used for a specific HTML tag, and some are for generic purposes.
+1. **The Seed**: is an amount of Sass classes that customizes basic things and sets a color scheme. Some classes are meant to be used for a specific HTML tag, and some are for generic purposes.
 2. **The Pulp**: is the plugin system, designed to expand the framework capabilities. As the name suggests, it revolves the pit with more customizations.
 
 ## Quick Start 🚀 
