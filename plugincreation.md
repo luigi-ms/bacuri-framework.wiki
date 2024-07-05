@@ -39,5 +39,5 @@ That is where all .scss files/compoments are stored
 
 ## See also
 
-- [[Pulp|Pulp]]
-- [[Pit|Pit]]
+- [[Pulp section|Pulp]]
+- [[Seed section|Seed]]

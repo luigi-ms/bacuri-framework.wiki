@@ -22,7 +22,7 @@ $ yarn add bacuri
 Import the basic stylish by adding the following line to your main Sass file:
 
 ```css
-@import "node_modules/bacuri/dist/pit.scss";
+@import "node_modules/bacuri/dist/seed.css";
 ```
 
 ### Expanding it
@@ -37,7 +37,7 @@ $ pulp -a author/plugin-name
 ```
 ## This is it? 😞 
 Of course not. 
-- Read the [[Pit section|Pit]] if you want to know which tags are currently stylized.
+- Read the [[Seed section|Seed]] if you want to know which tags are currently stylized.
 - See the [[Pulp section|Pulp]] for a better understading of the plugin system
 - And if you are interested in create your own plugin, the [[Plugin Creation section|plugincreation]] have a tutorial for you.
 

@@ -37,4 +37,4 @@ $ pulp -r plugin-name
 ## See also
 
 - [[Plugin Creation|plugincreation]]
-- [[Pit|Pit]]
+- [[Seed section|Seed]]

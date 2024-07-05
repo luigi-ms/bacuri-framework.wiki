@@ -1,7 +1,7 @@
-# The Pit - the basic styles
+# The Seed - the basic styles
 
 ## Introduction
-Pit is a set of Sass classes that styles a few HTML components.
+Seed is a set of Sass classes that styles a few HTML components.
 Some classes, like the layout related, only works for a specific tag
 
 ## Layout
@@ -43,7 +43,7 @@ In a case where a component must occupy half of width, use the .half-width class
 ```
 
 ## Typography
-The Pit by default has a sans-serif font named Lato, but the serif font Lora is available for
+The Seed by default has a sans-serif font named Lato, but the serif font Lora is available for
 any occasion. Just call the class .serifed-text in any tag you need:
 
 ```html
@@ -108,7 +108,7 @@ there is the .vertical-group class for when a one is required.
 </fieldset>
 ```
 
-Checkboxes
+## Checkboxes
 
 ```html
 <fieldset class="button-group vertical-group">
@@ -125,7 +125,7 @@ Checkboxes
 </fieldset>
 ```
 
-Radio Buttons
+## Radio Buttons
 
 ```html
 <fieldset class="button-group radio-group">
@@ -142,7 +142,7 @@ Radio Buttons
 </fieldset>
 ```
 
-Switch button
+## Switch button
 
 ```html
 <fieldset class="button-group vertical-group">
@@ -154,6 +154,6 @@ Switch button
 ```
 
 ## See also
-- [[Pulp|Pulp]]
+- [[Pulp section|Pulp]]
 - [Sass documentation](https://sass-lang.com/documentation/)
 - [Semantic HTML](https://developer.mozilla.org/en-US/curriculum/core/semantic-html/)
